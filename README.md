@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # To-Do List Application
 
 A simple console-based To-Do List application developed using Python. It helps users manage daily tasks through an interactive command-line interface.
@@ -34,3 +35,7 @@ Tasks are stored in `tasks.txt` to maintain data even after the application is c
 ## Author
 
 Hrushikesh Anumula
+=======
+# TO_DO_LIST
+A simple console-based To-Do List application developed using Python. It helps users manage daily tasks through an interactive command-line interface.
+>>>>>>> 21757770bf40a202f32badbc3a9f43385c42f108
